@@ -1,0 +1,5 @@
+{
+  "name": "AI Face Similarity Checker",
+  "description": "An application that uses AI to analyze and compare two uploaded photos to determine the similarity between the faces.",
+  "requestFramePermissions": []
+}
